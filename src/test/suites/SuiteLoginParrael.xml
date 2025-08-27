@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="Regressgion" verbose="1">
+    <test name="Login Test CRM" parallel="methods">
+        <parameter name="browser" value="edge"></parameter>
+        <classes>
+            <class name="Bai49_ParallelExecutionPOM.test.LoginTest"/>
+        </classes>
+    </test>
+</suite>
